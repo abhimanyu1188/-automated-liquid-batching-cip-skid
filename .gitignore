@@ -1,0 +1,42 @@
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# macOS system files
+.DS_Store
+
+# IDE settings and caches
+.vs/
+.vscode/
+*.suo
+*.user
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+~$*
+
+# Build and cache directories
+[Bb]in/
+[Oo]bj/
+[Cc]ache/
+
+# Log files
+*.log
+
+# Python development (future testing utilities)
+__pycache__/
+*.pyc
+.venv/
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+
+# Local recordings
+*.mp4
+*.mkv
+*.avi
